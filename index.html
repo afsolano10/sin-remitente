@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="referrer" content="no-referrer">
+<title>SIN REMITENTE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="share">
+<div class="page">
+
+  <div class="log" aria-hidden="true">
+    <div class="g1">[3F9A0C] CANAL_ANONIMO_INIT ... OK</div>
+    <div class="scramble"><span class="a">[C41D07] REMITENTE_DESCARTADO ... OK</span><span class="b">[▓▒░▓0█] R▒M▓T░NTE_D▒SC▓RT░D0 ... ██</span></div>
+    <div class="g4">[77B2E0] ESPERANDO_T▒XTO ... OK</div>
+  </div>
+
+  <header class="head">
+    <div class="hex" aria-hidden="true">65 73 63 72 69 62 69 72</div>
+    <h1 class="sliced" data-text="SIN REMITENTE">SIN REMITENTE</h1>
+    <p class="sub">Experiencias anónimas. Sin nombre ni cuenta.</p>
+  </header>
+
+  <div class="blocks"></div>
+
+  <nav aria-label="Secciones">
+    <a href="index.html" aria-current="page"><span aria-hidden="true">&gt;&nbsp;</span>ESCRIBIR</a>
+    <a href="leer.html">LEER</a>
+  </nav>
+
+  <main class="section" id="form">
+    <label for="txt" class="label g2">&gt; TU EXPERIENCIA<span class="cursor" aria-hidden="true">_</span></label>
+    <p class="help">Sin saludo, sin firma, sin nombres.</p>
+    <textarea id="txt" maxlength="2000" rows="8" placeholder="Escribe aquí."></textarea>
+    <input id="website" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="readout" id="readout">CARACTERES 0000 / 2000</p>
+    <button class="btn g3" type="button" id="send">ENVIAR</button>
+    <p id="status" aria-live="polite"></p>
+  </main>
+
+  <section class="rules" aria-label="Reglas">
+    <div class="rule">
+      <div class="blocks thin"></div>
+      <p><strong class="g1">REGLA 01 — SIN NOMBRES.</strong>No incluyas nombres, lugares, fechas ni datos que identifiquen a una persona, tampoco a ti.</p>
+    </div>
+    <div class="rule">
+      <div class="blocks thin"></div>
+      <p><strong class="g2">REGLA 02 — REVISIÓN PREVIA.</strong>Cada texto se revisa a mano antes de publicarse.</p>
+    </div>
+    <div class="rule">
+      <div class="blocks thin"></div>
+      <p><strong class="g3">REGLA 03 — TACHADOS.</strong>Si un texto incluye un dato que identifica a alguien, ese dato se tapa con un bloque: <span class="tachado" role="img" aria-label="dato tachado"></span>. El resto se publica como está escrito.</p>
+    </div>
+    <div class="rule">
+      <div class="blocks thin"></div>
+      <p><strong class="g4">REGLA 04 — SIN AVISO.</strong>No guardamos datos de contacto, así que no avisamos cuando un texto se publica ni podemos devolverlo.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="blocks thin"></div>
+    <div class="logline" aria-hidden="true">[FFFFFF] FIN_DE_ARCH▓▒░</div>
+    <p>No pedimos nombre, correo ni cuenta.</p>
+  </footer>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

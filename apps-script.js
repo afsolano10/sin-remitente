@@ -27,8 +27,11 @@ function doPost(e) {
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
+    const sh = sheet();
     // El apóstrofo inicial impide que el texto se interprete como fórmula.
-    sheet().appendRow([new Date(), "'" + text, "", false]);
+    sh.appendRow([new Date(), "'" + text, "", false]);
+    // Casilla de "approved" en la fila nueva (desmarcada).
+    sh.getRange(sh.getLastRow(), 4).insertCheckboxes();
   } finally {
     lock.releaseLock();
   }

@@ -1,4 +1,4 @@
-const API = "https://script.google.com/macros/s/REEMPLAZAR/exec";
+const API = "https://script.google.com/macros/s/AKfycbxQ1KClYsUKEQx6HSs9FA74BETKEaOWIs41svp8LCdsOhlzbWazxCPrqVO6YXtLND0jgA/exec";
 const TIMEOUT_MS = 20000;
 
 /* ---------- helpers ---------- */
